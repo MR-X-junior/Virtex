@@ -1,4 +1,4 @@
-# Virtex
+python3 Virtex.py# Virtex
 Download Virtex Via Termux ^_^
 
 CARA INSTALL NYA MELALUI TERMUX
